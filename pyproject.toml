@@ -1,0 +1,6 @@
+[project]
+name = "encruzilhada3d"
+version = "0.2.0"
+description = "3D survival engine for adaptive trading creatures"
+requires-python = ">=3.11"
+dependencies = ["numpy", "polars", "matplotlib"]
